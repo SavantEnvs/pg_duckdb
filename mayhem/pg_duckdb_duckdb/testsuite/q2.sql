@@ -1,0 +1,1 @@
+SELECT a, b FROM public.t WHERE a < 10 ORDER BY a DESC

@@ -1,0 +1,8 @@
+project: savantenvs/pg_duckdb
+target: pg_duckdb_parquet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pg_duckdb_parquet/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pg/bin/pg_duckdb_fuzz parquet @@
+    timeout: 10

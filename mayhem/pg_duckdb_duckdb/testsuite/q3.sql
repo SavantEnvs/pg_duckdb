@@ -1,0 +1,1 @@
+SELECT [1, 2, 3]::INTEGER[] AS l, {'k': 1, 'v': 'x'} AS s, MAP {'a': 1} AS m, 12345678901234567890::HUGEINT AS h

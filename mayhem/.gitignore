@@ -1,0 +1,4 @@
+# build.sh outputs (removed by `git clean -ffdX`, rebuilt by build.sh)
+/out/
+/build-test/
+/work/

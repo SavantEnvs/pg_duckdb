@@ -1,0 +1,1 @@
+SELECT count(*), sum(c)::DECIMAL(18,3), list(b ORDER BY a) FROM public.t GROUP BY a % 3
